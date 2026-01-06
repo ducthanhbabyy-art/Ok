@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="vi"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tài Xỉu Demo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div id="timer">60s</div>
+  <div id="balance">Coin: 1000</div>
+</header>
+
+<section class="bet">
+  <button id="btnTai" onclick="placeTai(100)">TÀI</button>
+  <button id="btnXiu" onclick="placeXiu(100)">XỈU</button>
+</section>
+
+<section id="bat-area">
+  <img id="bat" src="assets/img/bat.png" alt="bat">
+  <div id="dice-box" class="hidden">
+    <img id="d1" class="dice"><img id="d2" class="dice"><img id="d3" class="dice">
+  </div>
+</section>
+
+<section class="history">
+  <h3>Lịch sử cược (24h)</h3>
+  <ul id="betHistory"></ul>
+</section>
+
+<script src="main.js"></script>
+</body></html>
